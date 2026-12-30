@@ -1,19 +1,25 @@
-/*=============== EXPERIENCE ===============*/
-.experience{
+/*=============== WORK ===============*/
+.section__intro{
+   text-align: center;
+   margin-bottom: 2rem;
+}
+
+.work{
    &__container{
       list-style: none;
       display: grid;
-      row-gap: 2.5rem;
+      row-gap: 3rem;
    }
    &__item{
       display: grid;
-      row-gap: .5rem;
+      row-gap: .75rem;
+   }
+   &__meta{
+      font-size: var(--small-font-size);
    }
    &__date{
       position: relative;
       width: max-content;
-      align-self: start;
-      font-size: var(--small-font-size);
       font-weight: var(--font-medium);
       padding-left: 1.75rem;
 
@@ -27,22 +33,36 @@
          left: 0;
       }
    }
-   &__title{
-      font-size: var(--h3-font-size);
+   &__company,
+   &__role{
+      padding-left: 1.75rem;
    }
-   &__location{
-      font-size: var(--small-font-size);
-      margin-bottom: .75rem;
+   &__company{
+      font-weight: var(--font-semi-bold);
+      color: var(--title-color);
+   }
+   &__title{
+      font-size: var(--h2-font-size);
+      margin-bottom: .25rem;
+   }
+   &__what{
+      margin-bottom: 1rem;
    }
    &__list{
       list-style: square;
       color: var(--title-color);
       padding-left: 1.25rem;
-      margin-bottom: .75rem;
+      margin-bottom: 1rem;
 
       & li{
          margin-bottom: .35rem;
       }
+   }
+   &__result{
+      color: var(--title-color);
+      border-left: 4px solid var(--first-color);
+      padding: .25rem 0 .25rem .85rem;
+      margin-bottom: 1rem;
    }
    &__tech{
       font-size: var(--small-font-size);

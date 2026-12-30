@@ -156,5 +156,5 @@ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
    sr.reveal(`.home__name, .home__info, 
               .about__container .section__title-1, .about__info, 
               .contact__social, .contact__data`, {origin: 'left'})
-   sr.reveal(`.experience__item, .projects__card`, {origin: 'top', interval: 80})
+   sr.reveal(`.work__item, .projects__card`, {origin: 'top', interval: 80})
 }
