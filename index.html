@@ -221,29 +221,32 @@
 
           <div class="about__info">
             <p class="about__description">
-              Hi, I'm Venkat. I like working on tools that people keep open all
-              day, where a slow table or a confusing screen costs them real
-              time. I work mostly in React, and go into the API and database
-              when that's where the problem is.
+              Hi, I'm Venkat. I build web apps that stay fast and easy to use,
+              even with a lot of data on screen. I can take a feature from the
+              interface to the API and database, and lead the team building it.
             </p>
 
             <h3 class="about__subtitle">A brief timeline</h3>
             <ol class="about__timeline">
               <li>
                 <span class="about__year">2024–now</span>
-                <span><b>UBS.</b> Leading 6 UI developers on a trading platform, and studying for an M.S. in Information Systems Engineering &amp; Management at Harrisburg University.</span>
+                <span><b>Trading platform, UBS.</b> Real-time charts that help users make decisions 15% faster.</span>
               </li>
               <li>
                 <span class="about__year">2021–2023</span>
-                <span><b>Old Dominion University.</b> M.S. in Computer Science while building the university's web apps, plus an internship at Map Communications.</span>
+                <span><b>University web apps, Old Dominion University.</b> Room booking, payments and search, built end to end.</span>
+              </li>
+              <li>
+                <span class="about__year">2022</span>
+                <span><b>Virtual receptionist software, Map Communications.</b> Filtering cut from 4 seconds to 700 ms.</span>
               </li>
               <li>
                 <span class="about__year">2018–2021</span>
-                <span><b>Freshworks.</b> Senior engineer on a CRM: lead scoring, deals, AI features and an Outlook add-in.</span>
+                <span><b>Freshworks CRM.</b> Lead scoring, bulk tools and an Outlook add-in for sales teams, with page load time cut by 30%.</span>
               </li>
               <li>
                 <span class="about__year">2013–2018</span>
-                <span><b>Cognizant.</b> Built an online assessment application, from registration to results.</span>
+                <span><b>Online assessment application, Cognizant.</b> Registration, quizzes and admin screens, ready to use 30% sooner.</span>
               </li>
             </ol>
 
@@ -301,7 +304,7 @@
         </h2>
 
         <p class="section__intro container">
-          What each product does, and what I built.
+          What each product does, what improved, and what I built.
         </p>
 
         <ol class="work__container container">
@@ -316,6 +319,8 @@
               <h3 class="work__title">Trading platform</h3>
               <p class="work__what">An application for proposing trades, categorizing orders and validating them.</p>
 
+              <p class="work__result"><b>Result:</b> Users make decisions 15% faster with the real-time charts.</p>
+
               <ul class="work__list">
                 <li>Lead a team of 6 UI developers, and review code for 5 other teams.</li>
                 <li>Build real-time D3 charts that show trading transactions as they happen.</li>
@@ -323,33 +328,7 @@
                 <li>Move older class components to hooks, and wrap shared web components so React screens can use them.</li>
               </ul>
 
-              <p class="work__result"><b>Result:</b> Users make decisions 15% faster with the real-time charts.</p>
-
               <p class="work__tech">React, D3, AG Grid, Azure, Kubernetes, GitLab</p>
-            </div>
-          </li>
-
-          <li class="work__item">
-            <div class="work__meta">
-              <p class="work__date">May 2022 – Jul 2022</p>
-              <p class="work__company">Map Communications</p>
-              <p class="work__role">Software Developer Intern</p>
-            </div>
-
-            <div>
-              <h3 class="work__title">Virtual receptionist software</h3>
-              <p class="work__what">Software behind a service where live agents answer calls for other businesses.</p>
-
-              <ul class="work__list">
-                <li>Built WebRTC features, document sharing and a dashboard of agent statistics.</li>
-                <li>Integrated Twilio for voice, chat and SMS.</li>
-                <li>Sped up filtering in the employee management portal with database indexes and QueryDSL.</li>
-                <li>Added sign-in with JWT and LDAP.</li>
-              </ul>
-
-              <p class="work__result"><b>Result:</b> The filter query went from 4 seconds to 700 ms.</p>
-
-              <p class="work__tech">React, Java, Spring Boot, Oracle, WebRTC, Twilio, Docker</p>
             </div>
           </li>
 
@@ -364,6 +343,8 @@
               <h3 class="work__title">University web apps</h3>
               <p class="work__what">Websites and tools for the university, including a room booking system.</p>
 
+              <p class="work__result"><b>Result:</b> A shared component library made new features faster to build.</p>
+
               <ul class="work__list">
                 <li>Built features end to end, from Angular and React screens to Node.js APIs and MySQL.</li>
                 <li>Solved recurring dates in room booking, so repeat bookings work reliably.</li>
@@ -371,9 +352,31 @@
                 <li>Built search over large datasets with Elasticsearch.</li>
               </ul>
 
-              <p class="work__result"><b>Result:</b> A shared component library made new features faster to build.</p>
-
               <p class="work__tech">Angular, React, Node.js, Express, MySQL, Elasticsearch, Socket.IO</p>
+            </div>
+          </li>
+
+          <li class="work__item">
+            <div class="work__meta">
+              <p class="work__date">May 2022 – Jul 2022</p>
+              <p class="work__company">Map Communications</p>
+              <p class="work__role">Software Developer Intern</p>
+            </div>
+
+            <div>
+              <h3 class="work__title">Virtual receptionist software</h3>
+              <p class="work__what">Software behind a service where live agents answer calls for other businesses.</p>
+
+              <p class="work__result"><b>Result:</b> The filter query went from 4 seconds to 700 ms.</p>
+
+              <ul class="work__list">
+                <li>Built WebRTC features, document sharing and a dashboard of agent statistics.</li>
+                <li>Integrated Twilio for voice, chat and SMS.</li>
+                <li>Sped up filtering in the employee management portal with database indexes and QueryDSL.</li>
+                <li>Added sign-in with JWT and LDAP.</li>
+              </ul>
+
+              <p class="work__tech">React, Java, Spring Boot, Oracle, WebRTC, Twilio, Docker</p>
             </div>
           </li>
 
@@ -388,14 +391,14 @@
               <h3 class="work__title">Freshworks CRM</h3>
               <p class="work__what">A CRM for sales and marketing teams, sold today as Freshsales.</p>
 
+              <p class="work__result"><b>Result:</b> Page load time dropped by 30%, with 80% unit test coverage.</p>
+
               <ul class="work__list">
                 <li>Developed lead scoring, deal stages and the interface for Freddy AI.</li>
                 <li>Built bulk update and bulk email, so sales teams can act on many records at once.</li>
                 <li>Moved the charts from Plotly to Highcharts.</li>
                 <li>Loaded page sections only as users scroll to them, using the Intersection Observer API.</li>
               </ul>
-
-              <p class="work__result"><b>Result:</b> Page load time dropped by 30%, with 80% unit test coverage.</p>
 
               <p class="work__tech">React, Redux, TypeScript, Highcharts, Jest, Jenkins, AWS</p>
             </div>
@@ -432,13 +435,13 @@
               <h3 class="work__title">Online assessment application</h3>
               <p class="work__what">A web app for registering candidates, running quizzes and managing question banks.</p>
 
+              <p class="work__result"><b>Result:</b> Time to first interactive dropped by 30%.</p>
+
               <ul class="work__list">
                 <li>Built the registration, quiz and admin screens using Pearson's design system.</li>
                 <li>Set up the MySQL database for users, question banks and past scores.</li>
                 <li>Split the code by route, so each page loads only what it needs.</li>
               </ul>
-
-              <p class="work__result"><b>Result:</b> Time to first interactive dropped by 30%.</p>
 
               <p class="work__tech">React, Redux, AngularJS, MySQL, Jest</p>
             </div>
