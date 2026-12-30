@@ -8,26 +8,37 @@ const navMenu = document.getElementById('nav-menu'),
 if(navToggle){
     navToggle.addEventListener('click', () =>{
         navMenu.classList.add('show-menu')
+        navToggle.setAttribute('aria-expanded', 'true')
+        navClose.focus()
     })
 }
 
 /*===== MENU HIDDEN =====*/
+const closeMenu = () =>{
+    navMenu.classList.remove('show-menu')
+    navToggle.setAttribute('aria-expanded', 'false')
+}
+
 /* Validate if constant exists */
 if(navClose){
     navClose.addEventListener('click', () =>{
-        navMenu.classList.remove('show-menu')
+        closeMenu()
+        navToggle.focus()
     })
 }
+
+document.addEventListener('keydown', (e) =>{
+    if(e.key === 'Escape' && navMenu.classList.contains('show-menu')){
+        closeMenu()
+        navToggle.focus()
+    }
+})
 
 /*=============== REMOVE MENU MOBILE ===============*/
 const navLink = document.querySelectorAll('.nav__link')
 
-const linkAction = () =>{
-    const navMenu = document.getElementById('nav-menu')
-    // When we click on each nav__link, we remove the show-menu class
-    navMenu.classList.remove('show-menu')
-}
-navLink.forEach(n => n.addEventListener('click', linkAction))
+// When we click on each nav__link, we remove the show-menu class
+navLink.forEach(n => n.addEventListener('click', closeMenu))
 
 /*=============== SHADOW HEADER ===============*/
 const shadowHeader = () =>{
@@ -61,7 +72,7 @@ const sendEmail = (e) =>{
 
       }, () =>{
          // Show error message
-         contactMessage.textContent = 'Message not sent (service error) ❌'
+         contactMessage.textContent = 'Message not sent. Please email mvs.teja91@gmail.com instead ❌'
       })
 }
 
@@ -117,6 +128,10 @@ if (selectedTheme) {
   themeButton.classList[selectedIcon === 'ri-moon-line' ? 'add' : 'remove'](iconTheme)
 }
 
+// Tell assistive technology whether the dark theme is on
+const updateThemeState = () => themeButton.setAttribute('aria-pressed', getCurrentTheme() === 'dark')
+updateThemeState()
+
 // Activate / deactivate the theme manually with the button
 themeButton.addEventListener('click', () => {
     // Add or remove the dark / icon theme
@@ -125,19 +140,21 @@ themeButton.addEventListener('click', () => {
     // We save the theme and the current icon that the user chose
     localStorage.setItem('selected-theme', getCurrentTheme())
     localStorage.setItem('selected-icon', getCurrentIcon())
+    updateThemeState()
 })
 
 /*=============== SCROLL REVEAL ANIMATION ===============*/
-const sr = ScrollReveal({
-    origin: 'top',
-    distance: '60px',
-    duration: 2500,
-    delay: 400,
-    // reset: true // Animations repeat
- })
+// Skipped for visitors who prefer reduced motion
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+   const sr = ScrollReveal({
+      distance: '24px',
+      duration: 500,
+      // reset: true // Animations repeat
+   })
 
- sr.reveal(`.home__perfil, .about__image, .contact__mail`, {origin: 'right'})
- sr.reveal(`.home__name, .home__info, 
-            .about__container .section__title-1, .about__info, 
-            .contact__social, .contact__data`, {origin: 'left'})
- sr.reveal(`.services__card, .projects__card`, {interval: 100})
+   sr.reveal(`.home__perfil, .about__image, .contact__mail`, {origin: 'right'})
+   sr.reveal(`.home__name, .home__info, 
+              .about__container .section__title-1, .about__info, 
+              .contact__social, .contact__data`, {origin: 'left'})
+   sr.reveal(`.experience__item, .projects__card`, {origin: 'top', interval: 80})
+}

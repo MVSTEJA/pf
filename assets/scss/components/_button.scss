@@ -5,6 +5,8 @@
    align-items: center;
    justify-content: center;
    column-gap: .5rem;
+   min-height: 3.5rem;
+   white-space: nowrap;
 }
 
 .button{
@@ -20,6 +22,11 @@
    &:hover{
       background-color: var(--first-color);
    }
+   &__ghost strong{
+      display: flex;
+      align-items: center;
+      column-gap: .25rem;
+   }
    &__ghost{
       border: 3px solid var(--black-color);
       color: var(--black-color);
@@ -33,4 +40,4 @@
          border: 3px solid var(--first-color);
       }
    }
-}
+}

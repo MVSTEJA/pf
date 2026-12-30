@@ -74,12 +74,35 @@
 }
 
 @media screen and (min-width: 768px){
-   .services__container{
-      grid-template-columns: repeat(2, 250px);
+   .experience__container{
+      max-width: 860px;
+      margin-inline: auto;
+      padding-inline: 1.5rem;
+   }
+   .experience__item{
+      grid-template-columns: 200px 1fr;
+      column-gap: 2rem;
+   }
+   .experience__date{
+      line-height: 1.75rem;
    }
 
    .projects__container{
       grid-template-columns: repeat(2, 350px);
+   }
+}
+
+/* Below the desktop layout */
+@media screen and (max-width: 1149px){
+   .contact__data{
+      margin-right: auto;
+
+      & .section__title-2{
+         margin: .75rem auto 2rem;
+      }
+   }
+   .home__social{
+      height: 80px;
    }
 }
 
@@ -115,7 +138,7 @@
       }
       &__list{
          flex-direction: row;
-         column-gap: 4rem;
+         column-gap: 3.25rem;
       }
       &__menu{
          margin-left: auto;
@@ -307,7 +330,7 @@
          }
       }
       &__list{
-         margin-bottom: 5rem;
+         margin-bottom: 2.5rem;
       }
       &__buttons{
          justify-content: initial;
@@ -322,29 +345,10 @@
       }
    }
 
-   .services{
-      &__container{
-         grid-template-columns: repeat(, 282px);
-         column-gap: 5rem;
-         padding-block: 3rem 5rem;
-      }
-      &__content{
-         padding: 6.5rem 1.5rem 3.5rem;
-         border: 6px solid var(--black-color);
-      }
-      &__icon i{
-         font-size: 3rem;
-      }
-      &__box{
-         width: 32px;
-         height: 32px;
-      }
-      &__title{
-         margin-bottom: 1.5rem;
-      }
-      &__card:hover .services__border{
-         transform: translate(1.25rem, 1.25rem);
-      }
+   .experience__container{
+      max-width: 1000px;
+      padding-block: 2rem 4rem;
+      row-gap: 3rem;
    }
 
    .projects{

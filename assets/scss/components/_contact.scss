@@ -66,7 +66,6 @@
    &__button{
       font-family: var(--body-font);
       font-size: var(--normal-font-size);
-      outline: none;
       border: none;
    }
    &__input{
@@ -151,6 +150,10 @@
          font-size: var(--small-font-size);
          font-weight: var(--font-semi-bold);
       }
+      &-description-2 a{
+         color: inherit;
+         text-decoration: underline;
+      }
       &-links{
          display: flex;
          justify-content: center;
@@ -177,4 +180,4 @@
       bottom: -1.6rem;
       left: 0;
    }
-}
+}

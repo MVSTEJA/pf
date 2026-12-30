@@ -1,6 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Venkata Matcha | Senior Full-Stack Engineer</title>
+    <meta
+      name="description"
+      content="Venkata Matcha is a senior full-stack engineer with 10+ years building React and TypeScript apps, with Node.js and Java behind them."
+    />
+    <link rel="canonical" href="https://mvsteja.github.io/pf/" />
+
+    <!--=============== LINK PREVIEW ===============-->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mvsteja.github.io/pf/" />
+    <meta property="og:title" content="Venkata Matcha | Senior Full-Stack Engineer" />
+    <meta
+      property="og:description"
+      content="10+ years building React and TypeScript apps, with Node.js and Java behind them."
+    />
+    <meta property="og:image" content="https://mvsteja.github.io/pf/assets/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-R8XWM2PHVV"></script>
     <script>
@@ -10,27 +33,19 @@
 
       gtag('config', 'G-R8XWM2PHVV');
     </script>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!--=============== FAVICON ===============-->
-    <link
-      rel="shortcut icon"
-      href="assets/img/favicon.png"
-      type="image/x-icon"
-    />
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" />
 
     <!--=============== REMIXICONS ===============-->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css"
-      crossorigin=""
+      crossorigin="anonymous"
     />
 
     <!--=============== CSS ===============-->
     <link rel="stylesheet" href="assets/css/styles.css" />
-
-    <title>Responsive portfolio website Venkata Matcha</title>
   </head>
   <body>
     <!--==================== HEADER ====================-->
@@ -45,7 +60,7 @@
         <div class="nav__menu" id="nav-menu">
           <span class="nav__title">Menu</span>
 
-          <h3 class="nav__name">Venkata</h3>
+          <p class="nav__name">Venkata</p>
 
           <ul class="nav__list">
             <li class="nav__item">
@@ -54,6 +69,10 @@
 
             <li class="nav__item">
               <a href="#about" class="nav__link">About Me</a>
+            </li>
+
+            <li class="nav__item">
+              <a href="#experience" class="nav__link">Experience</a>
             </li>
 
             <li class="nav__item">
@@ -68,19 +87,32 @@
           </ul>
 
           <!-- Close button -->
-          <div class="nav__close" id="nav-close">
-            <i class="ri-close-line"></i>
-          </div>
+          <button type="button" class="nav__close" id="nav-close" aria-label="Close menu">
+            <i class="ri-close-line" aria-hidden="true"></i>
+          </button>
         </div>
 
         <div class="nav__buttons">
           <!-- Theme button -->
-          <i class="ri-moon-line change-theme" id="theme-button"></i>
+          <button
+            type="button"
+            class="ri-moon-line change-theme"
+            id="theme-button"
+            aria-label="Dark theme"
+            aria-pressed="false"
+          ></button>
 
           <!-- Toggle button -->
-          <div class="nav__toggle" id="nav-toggle">
-            <i class="ri-menu-4-line"></i>
-          </div>
+          <button
+            type="button"
+            class="nav__toggle"
+            id="nav-toggle"
+            aria-label="Open menu"
+            aria-controls="nav-menu"
+            aria-expanded="false"
+          >
+            <i class="ri-menu-4-line" aria-hidden="true"></i>
+          </button>
         </div>
       </nav>
     </header>
@@ -95,8 +127,10 @@
           <div class="home__perfil">
             <div class="home__image">
               <img
-                src="assets/img/profile-pic.jpg"
-                alt="image"
+                src="assets/img/profile-pic.webp"
+                alt="Portrait of Venkata Matcha"
+                width="567"
+                height="818"
                 class="home__img"
               />
               <div class="home__shadow"></div>
@@ -116,37 +150,36 @@
             </div>
 
             <div class="home__social">
-              <!-- <a href="https://www.instagram.com/" target="_blank" class="home__social-link">
-                        <i class="ri-instagram-line"></i>
-                     </a> -->
 
               <a
                 href="https://www.linkedin.com/in/mvsteja91/"
-                target="_blank"
+                aria-label="LinkedIn profile"
+                target="_blank" rel="noopener"
                 class="home__social-link"
               >
-                <i class="ri-linkedin-box-line"></i>
+                <i class="ri-linkedin-box-line" aria-hidden="true"></i>
               </a>
 
               <a
                 href="https://github.com/MVSTEJA/"
-                target="_blank"
+                aria-label="GitHub profile"
+                target="_blank" rel="noopener"
                 class="home__social-link"
               >
-                <i class="ri-github-line"></i>
+                <i class="ri-github-line" aria-hidden="true"></i>
               </a>
             </div>
           </div>
 
           <div class="home__info">
             <p class="home__description">
-              <b>Sofware Engineer</b>, with huge experience in frontend
-              good backend development skills, and carry some amount of mobile dev skills both hybrid and native.
+              <b>Senior Full-Stack Engineer</b> with 10+ years building React
+              and TypeScript apps, with Node.js and Java behind them.
             </p>
 
-            <a href="#about" class="home__scroll">
+            <a href="#about" class="home__scroll" aria-label="Scroll down to About Me">
               <div class="home__scroll-box">
-                <i class="ri-arrow-down-s-line"></i>
+                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
               </div>
 
               <span class="home__scroll-text">Scroll Down</span>
@@ -165,8 +198,11 @@
           <div class="about__perfil">
             <div class="about__image">
               <img
-                src="assets/img/picofme.png"
-                alt="image"
+                src="assets/img/about-pic.webp"
+                alt="Venkata Matcha in front of the Golden Gate Bridge"
+                width="700"
+                height="875"
+                loading="lazy"
                 class="about__img"
               />
 
@@ -184,52 +220,140 @@
 
           <div class="about__info">
             <p class="about__description">
-              Passionate about creating <b>Web Applications</b> with
-              <b>JS & CSS libraries</b>
+              I build <b>data-heavy web applications</b>, from trading
+              platforms to CRM products, and care about making them fast and
+              easy to maintain.
             </p>
             <p class="about__description">
-              I am a May 2023, M.S in C.S grad, ODU, Norfolk, VA.
+              I currently lead a team of <b>6 UI developers</b> on a trading
+              platform at UBS. Before that I worked at Freshworks and Cognizant.
             </p>
             <p class="about__description">
-              I have 8 years of work exp, currently i work as a consultant at UBS, Weehawken and worked for organisations such as
-              Map Communications, Freshworks Inc And Cognizant.
+              I hold an M.S. in Computer Science from Old Dominion University
+              and am working towards an M.S. in Information Systems Engineering
+              &amp; Management at Harrisburg University.
             </p>
-            <b>My skills are:</b>
-         <br />
+
+            <h3 class="about__subtitle">Skills</h3>
             <ul class="about__list">
               <li class="about__item">
-                <b>Frontend:</b> HTML, CSS, JavaScript, Java, React, Redux, RTK, React-query, Redux Sagas.
+                <b>Frontend:</b> React, TypeScript, JavaScript, Redux, React
+                Query, AG Grid, D3, HTML, CSS
               </li>
               <li class="about__item">
-                <b>Backend:</b> JavaScript, Java, Node JS, SpringBoot.
+                <b>Backend:</b> Node.js, Java, Spring Boot, REST APIs, SQL,
+                NoSQL
               </li>
               <li class="about__item">
-               <b>Mobile:</b> Dart, Flutter, React Native, Swift.
-             </li>
+                <b>Cloud &amp; DevOps:</b> AWS, Azure, Kubernetes, Docker,
+                Jenkins, GitLab CI
+              </li>
+              <li class="about__item">
+                <b>Testing:</b> Jest, Enzyme, React Testing Library
+              </li>
+              <li class="about__item">
+                <b>Mobile:</b> React Native, Flutter, Swift
+              </li>
             </ul>
 
             <div class="about__buttons">
               <a href="#contact" class="button">
-                <i class="ri-send-plane-line"></i> Contact Me
+                <i class="ri-send-plane-line" aria-hidden="true"></i> Contact Me
               </a>
 
               <a
                 href="assets/docs/Software-Engineer.pdf" download=""
                 class="button__ghost"
               >
-                <strong>CV <i class="ri-download-line"></i></strong>
+                <strong>Resume <i class="ri-download-line" aria-hidden="true"></i></strong>
               </a>
 
               <a
                 href="https://www.linkedin.com/in/mvsteja91/"
-                target="_blank"
+                aria-label="LinkedIn profile"
+                target="_blank" rel="noopener"
                 class="button__ghost"
               >
-                <i class="ri-linkedin-box-line"></i>
+                <i class="ri-linkedin-box-line" aria-hidden="true"></i>
               </a>
             </div>
           </div>
         </div>
+      </section>
+
+      <!--==================== EXPERIENCE ====================-->
+      <section class="experience section" id="experience">
+        <h2 class="section__title-1">
+          <span>Experience</span>
+        </h2>
+
+        <ol class="experience__container container">
+          <li class="experience__item">
+            <p class="experience__date">Jan 2024 – Present</p>
+
+            <div>
+              <h3 class="experience__title">Senior Frontend Engineer, UBS</h3>
+              <p class="experience__location">Weehawken, NJ</p>
+
+              <ul class="experience__list">
+                <li>Lead a team of 6 UI developers building a platform for proposing, categorizing and validating trades.</li>
+                <li>Build real-time D3 visualizations of trading transactions, helping users make decisions 15% faster.</li>
+                <li>Modernize the codebase: class components to hooks, and React wrappers for web components.</li>
+              </ul>
+
+              <p class="experience__tech">React, AG Grid, D3, Azure, Kubernetes, GitLab</p>
+            </div>
+          </li>
+
+          <li class="experience__item">
+            <p class="experience__date">May 2022 – Jul 2022</p>
+
+            <div>
+              <h3 class="experience__title">Software Developer Intern, Map Communications</h3>
+              <p class="experience__location">Chesapeake, VA</p>
+
+              <ul class="experience__list">
+                <li>Cut a complex filter query from 4 seconds to 700 ms with database indexing and QueryDSL.</li>
+                <li>Built WebRTC, document sharing and an agent statistics dashboard for a virtual receptionist product.</li>
+              </ul>
+
+              <p class="experience__tech">React, Java, Spring Boot, WebRTC, JWT, LDAP</p>
+            </div>
+          </li>
+
+          <li class="experience__item">
+            <p class="experience__date">Nov 2018 – Aug 2021</p>
+
+            <div>
+              <h3 class="experience__title">Senior Software Engineer, Freshworks</h3>
+              <p class="experience__location">Chennai, India</p>
+
+              <ul class="experience__list">
+                <li>Developed lead scoring, deal stages and Freddy AI features for the CRM.</li>
+                <li>Reduced page load time by 30% by lazy-loading sections with the Intersection Observer API.</li>
+                <li>Built and deployed the Freshworks CRM Outlook add-in, and reached 80% unit test coverage.</li>
+              </ul>
+
+              <p class="experience__tech">React, Redux, Jest, Enzyme, Jenkins, AWS, Kubernetes</p>
+            </div>
+          </li>
+
+          <li class="experience__item">
+            <p class="experience__date">Aug 2013 – Nov 2018</p>
+
+            <div>
+              <h3 class="experience__title">Senior Associate, Cognizant</h3>
+              <p class="experience__location">Chennai, India</p>
+
+              <ul class="experience__list">
+                <li>Built the front end of a quiz and assessment application using Pearson's design system.</li>
+                <li>Cut time to first interactive by 30% with route-based code splitting.</li>
+              </ul>
+
+              <p class="experience__tech">React, Redux, AngularJS, Jest, Bootstrap</p>
+            </div>
+          </li>
+        </ol>
       </section>
 
       <!--==================== PROJECTS ====================-->
@@ -242,332 +366,129 @@
           <article class="projects__card">
             <div class="projects__image">
               <img
-                src="assets/img/project-images/pets.jpg"
-                alt="image"
+                src="assets/img/project-images/pet-finder.webp"
+                alt="Sign-in screen of the pet finder app"
                 class="projects__img"
+                width="800"
+                height="533"
+                loading="lazy"
               />
 
               <a
+                href="https://pet-home-finder-app.vercel.app"
                 target="_blank"
-                href="https://digital-library-search.onrender.com"
+                rel="noopener"
                 class="projects__button button"
+                aria-label="Open the pet finder demo"
               >
-                <i class="ri-arrow-right-up-line"></i>
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
               </a>
             </div>
 
             <div class="projects__content">
-              <h3 class="projects__subtitle">App</h3>
-              <h2 class="projects__title">A pet finder app</h2>
+              <h3 class="projects__title">Pet finder</h3>
 
-              <p class="projects__description">
-                A Web app for searching pets filtering them, based on breeds and
-                their location.
-              </p>
+              <p class="projects__description">Search and filter adoptable dogs by breed and location, then get a match from the ones you select. Unit tested.</p>
+
+              <p class="projects__tech">React, TypeScript, React Query, MUI, Vitest</p>
             </div>
 
             <div class="projects__buttons">
               <a
                 href="https://github.com/MVSTEJA/pet-finder"
                 target="_blank"
+                rel="noopener"
                 class="projects__link"
+                aria-label="Pet finder source code on GitHub"
               >
-                <i class="ri-github-line"></i> View
+                <i class="ri-github-line" aria-hidden="true"></i> Code
               </a>
-
-              <!-- <a
-                href="https://dribbble.com/"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-dribbble-line"></i> View
-              </a> -->
             </div>
           </article>
 
           <article class="projects__card">
             <div class="projects__image">
               <img
-                src="assets/img/project-images/digi-lib.jpg"
-                alt="image"
+                src="assets/img/project-images/product-browser.webp"
+                alt="Card view of the product browser"
                 class="projects__img"
-              />
-
-              <a
-                target="_blank"
-                href="https://digital-library-search.onrender.com"
-                class="projects__button button"
-              >
-                <i class="ri-arrow-right-up-line"></i>
-              </a>
-            </div>
-
-            <div class="projects__content">
-              <h3 class="projects__subtitle">App</h3>
-              <h2 class="projects__title">Digital papers library</h2>
-
-              <p class="projects__description">
-                A Web app for searching IEEE papers, built on top of Elastic
-                search.
-              </p>
-            </div>
-
-            <div class="projects__buttons">
-              <a
-                href="https://github.com/MVSTeja06/digital-library-search-vmatc001"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-github-line"></i> View
-              </a>
-
-              <!-- <a
-                href="https://dribbble.com/"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-dribbble-line"></i> View
-              </a> -->
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <div class="projects__image">
-              <img
-                src="assets/img/project-images/shopping.jpg"
-                alt="image"
-                class="projects__img"
-              />
-
-              <a
-                href="https://igt-api.web.app/"
-                class="projects__button button"
-              >
-                <i class="ri-arrow-right-up-line"></i>
-              </a>
-            </div>
-
-            <div class="projects__content">
-              <h3 class="projects__subtitle">App</h3>
-              <h2 class="projects__title">Shopping app</h2>
-
-              <p class="projects__description">
-                A Shopping App, features such as add to cart, sort and filters.
-              </p>
-            </div>
-
-            <div class="projects__buttons">
-              <a
-                href="https://github.com/MVSTEJA/IGT_shp_cart"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-github-line"></i> View
-              </a>
-
-              <!-- <a
-                href="https://dribbble.com/"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-dribbble-line"></i> View
-              </a> -->
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <div class="projects__image">
-              <img
-                src="assets/img/project-images/cars.jpg"
-                alt="image"
-                class="projects__img"
-              />
-
-              <a
-                href="https://cars-com-pagin-filter.web.app/"
-                class="projects__button button"
-              >
-                <i class="ri-arrow-right-up-line"></i>
-              </a>
-            </div>
-
-            <div class="projects__content">
-              <h3 class="projects__subtitle">App</h3>
-              <h2 class="projects__title">Cars search app</h2>
-
-              <p class="projects__description">
-                A project where one could search for cars.
-              </p>
-            </div>
-
-            <div class="projects__buttons">
-              <a
-                href="https://github.com/MVSTEJA/Cars.com-pagin-filter"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-github-line"></i> View
-              </a>
-
-              <!-- <a
-                href="https://dribbble.com/"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-dribbble-line"></i> View
-              </a> -->
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <div class="projects__image">
-              <img
-                src="assets/img/project-1.jpg"
-                alt="image"
-                class="projects__img"
+                width="800"
+                height="533"
+                loading="lazy"
               />
 
               <a
                 href="https://fpro-products.onrender.com/"
+                target="_blank"
+                rel="noopener"
                 class="projects__button button"
+                aria-label="Open the product browser demo"
               >
-                <i class="ri-arrow-right-up-line"></i>
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
               </a>
             </div>
 
             <div class="projects__content">
-              <h3 class="projects__subtitle">App</h3>
-              <h2 class="projects__title">Product search and item display</h2>
+              <h3 class="projects__title">Product browser</h3>
 
-              <p class="projects__description">
-                A responsive product display page.
-              </p>
+              <p class="projects__description">A responsive list and card view with loading states. Uses the public Star Wars API as sample data.</p>
+
+              <p class="projects__tech">React, Redux Toolkit, MUI</p>
             </div>
 
             <div class="projects__buttons">
               <a
                 href="https://github.com/MVSTEJA/fpro-products"
                 target="_blank"
+                rel="noopener"
                 class="projects__link"
+                aria-label="Product browser source code on GitHub"
               >
-                <i class="ri-github-line"></i> View
+                <i class="ri-github-line" aria-hidden="true"></i> Code
               </a>
-
-              <!-- <a
-                href="https://dribbble.com/"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-dribbble-line"></i> View
-              </a> -->
             </div>
           </article>
 
           <article class="projects__card">
             <div class="projects__image">
               <img
-                src="assets/img/project-images/rocket.jpg"
-                alt="image"
+                src="assets/img/project-images/shopping-cart.webp"
+                alt="Product grid of the shopping cart app"
                 class="projects__img"
+                width="800"
+                height="533"
+                loading="lazy"
               />
 
               <a
-                href="https://sapient-xt-spacex.web.app/"
+                href="https://igt-api.web.app/"
+                target="_blank"
+                rel="noopener"
                 class="projects__button button"
+                aria-label="Open the shopping cart demo"
               >
-                <i class="ri-arrow-right-up-line"></i>
+                <i class="ri-arrow-right-up-line" aria-hidden="true"></i>
               </a>
             </div>
 
             <div class="projects__content">
-              <h3 class="projects__subtitle">App</h3>
+              <h3 class="projects__title">Shopping cart</h3>
 
-              <h2 class="projects__title">SpaceX rocket launch programs</h2>
-              <p class="projects__description">
-                A Space launch, filter by launch year, succesful launch and
-                successful landing app.
-              </p>
+              <p class="projects__description">A small store with categories, price filters, sorting and a cart. Runs on sample products.</p>
+
+              <p class="projects__tech">React, Redux, Redux Thunk, Sass</p>
             </div>
 
             <div class="projects__buttons">
               <a
-                href="https://github.com/MVSTEJA/SP_spacex_launches"
+                href="https://github.com/MVSTEJA/IGT_shp_cart"
                 target="_blank"
+                rel="noopener"
                 class="projects__link"
+                aria-label="Shopping cart source code on GitHub"
               >
-                <i class="ri-github-line"></i> View
+                <i class="ri-github-line" aria-hidden="true"></i> Code
               </a>
-
-              <!-- <a
-                href="https://dribbble.com/"
-                target="_blank"
-                class="projects__link"
-              >
-                <i class="ri-dribbble-line"></i> View
-              </a> -->
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!--==================== SERVICES ====================-->
-      <section class="services section">
-        <h2 class="section__title-2">
-          <span>Interests</span>
-        </h2>
-
-        <div class="services__container container grid">
-          <!-- <article class="services__card">
-            <div class="services__border"></div>
-
-            <div class="services__content">
-              <div class="services__icon">
-                <div class="services__box"></div>
-                <i class="ri-layout-4-line"></i>
-              </div>
-
-              <h2 class="services__title">Web Design</h2>
-
-              <p class="services__description">
-                Beautiful and elegant designs with interfaces that are
-                intuitive, efficient and pleasant to use for the user.
-              </p>
-            </div>
-          </article> -->
-
-          <article class="services__card">
-            <div class="services__border"></div>
-
-            <div class="services__content">
-              <div class="services__icon">
-                <div class="services__box"></div>
-                <i class="ri-code-box-line"></i>
-              </div>
-
-              <h2 class="services__title">Development</h2>
-
-              <p class="services__description">
-                Custom web development tailored to your specifications, designed
-                to provide a flawless user experience.
-              </p>
-            </div>
-          </article>
-
-          <article class="services__card">
-            <div class="services__border"></div>
-
-            <div class="services__content">
-              <div class="services__icon">
-                <div class="services__box"></div>
-                <i class="ri-smartphone-line"></i>
-              </div>
-
-              <h2 class="services__title">Mobile App</h2>
-
-              <p class="services__description">
-                Design and transform website projects into mobile apps to
-                provide a seamless user experience.
-              </p>
             </div>
           </article>
         </div>
@@ -582,20 +503,19 @@
             </h2>
 
             <p class="contact__description-1">
-              I will read all emails. Send me any message you want and I'll get
-              back to you.
+              Have a role, a project or a question? Send me a message and I'll
+              get back to you.
             </p>
 
             <p class="contact__description-2">
-              I need your <b>Name</b> and <b>Email Address</b>, but you won't
-              receive anything other than your reply.
+              Your name and email are only used to reply.
             </p>
 
             <div class="geometric-box"></div>
           </div>
 
           <div class="contact__mail">
-            <h2 class="contact__title">Send Me A Message</h2>
+            <h3 class="contact__title">Send Me A Message</h3>
 
             <form action="" class="contact__form" id="contact-form">
               <div class="contact__group">
@@ -603,6 +523,7 @@
                   <input
                     type="text"
                     name="user_name"
+                    autocomplete="given-name"
                     class="contact__input"
                     id="name"
                     required
@@ -615,6 +536,7 @@
                   <input
                     type="email"
                     name="user_email"
+                    autocomplete="email"
                     class="contact__input"
                     id="email"
                     required
@@ -649,10 +571,10 @@
                 <label for="message" class="contact__label">Message</label>
               </div>
 
-              <p class="contact__message" id="contact-message"></p>
+              <p class="contact__message" id="contact-message" role="status"></p>
 
               <button type="submit" class="contact__button button">
-                <i class="ri-send-plane-line"></i> Send Message
+                <i class="ri-send-plane-line" aria-hidden="true"></i> Send Message
               </button>
             </form>
           </div>
@@ -667,33 +589,31 @@
             <div class="contact__social-data">
               <div>
                 <p class="contact__social-description-1">
-                  Does not send emails.
+                  Prefer email?
                 </p>
 
                 <p class="contact__social-description-2">
-                  Write me on my social networks.
+                  <a href="mailto:mvs.teja91@gmail.com">mvs.teja91@gmail.com</a>
                 </p>
               </div>
 
               <div class="contact__social-links">
                 <a
-                  href="https://www.facebook.com/surya.teja.754/"
+                  href="https://github.com/MVSTEJA/"
+                  aria-label="GitHub profile"
                   class="contact__social-link"
-                  target="_blank"
+                  target="_blank" rel="noopener"
                 >
-                  <i class="ri-facebook-circle-line"></i>
+                  <i class="ri-github-line" aria-hidden="true"></i>
                 </a>
-
-                <!-- <a href="https://www.instagram.com/" class="contact__social-link" target="_blank">
-                           <i class="ri-instagram-line"></i>
-                        </a> -->
 
                 <a
                   href="https://www.linkedin.com/in/mvsteja91/"
+                  aria-label="LinkedIn profile"
                   class="contact__social-link"
-                  target="_blank"
+                  target="_blank" rel="noopener"
                 >
-                  <i class="ri-linkedin-box-line"></i>
+                  <i class="ri-linkedin-box-line" aria-hidden="true"></i>
                 </a>
               </div>
             </div>
@@ -715,20 +635,23 @@
           </li>
 
           <li>
+            <a href="#experience" class="footer__link">Experience</a>
+          </li>
+
+          <li>
             <a href="#projects" class="footer__link">Projects</a>
           </li>
         </ul>
 
         <span class="footer__copy">
-          &#169; All Rights Reserved By
-          <a href="#">MVSTeja.</a>
+          &#169; Venkata Matcha
         </span>
       </div>
     </footer>
 
     <!--========== SCROLL UP ==========-->
-    <a href="#" class="scrollup" id="scroll-up">
-      <i class="ri-arrow-up-s-line"></i>
+    <a href="#" class="scrollup" id="scroll-up" aria-label="Back to top">
+      <i class="ri-arrow-up-s-line" aria-hidden="true"></i>
     </a>
 
     <!--=============== SCROLLREVEAL ===============-->
