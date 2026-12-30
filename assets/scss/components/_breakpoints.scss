@@ -74,17 +74,17 @@
 }
 
 @media screen and (min-width: 768px){
-   .experience__container{
+   .work__container{
       max-width: 860px;
       margin-inline: auto;
       padding-inline: 1.5rem;
    }
-   .experience__item{
-      grid-template-columns: 200px 1fr;
+   .work__item{
+      grid-template-columns: 220px 1fr;
       column-gap: 2rem;
    }
-   .experience__date{
-      line-height: 1.75rem;
+   .work__meta{
+      padding-top: .25rem;
    }
 
    .projects__container{
@@ -345,7 +345,7 @@
       }
    }
 
-   .experience__container{
+   .work__container{
       max-width: 1000px;
       padding-block: 2rem 4rem;
       row-gap: 3rem;
@@ -364,9 +364,6 @@
       }
       &__content{
          margin-bottom: 2rem;
-      }
-      &__button{
-         right: 1.25rem;
       }
    }
 

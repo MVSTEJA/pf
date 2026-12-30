@@ -73,6 +73,22 @@
       font-size: var(--h3-font-size);
       margin-bottom: .5rem;
    }
+   &__timeline{
+      list-style: none;
+      color: var(--title-color);
+      margin-bottom: 1.75rem;
+
+      & li{
+         display: grid;
+         grid-template-columns: 5.5rem 1fr;
+         column-gap: .5rem;
+         margin-bottom: .6rem;
+      }
+   }
+   &__year{
+      font-weight: var(--font-medium);
+      color: var(--text-color);
+   }
    &__item{
       margin-bottom: .25rem;
    }
