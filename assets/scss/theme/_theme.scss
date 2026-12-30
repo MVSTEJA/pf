@@ -8,6 +8,8 @@
 .change-theme{
 	font-size: 1.25rem;
 	color: var(--title-color);
+	background: none;
+	border: none;
 	cursor: pointer;
 	transition: color .3s;
 }
@@ -43,7 +45,7 @@ body.dark-theme{
 						hsla(14, 80%, 50%, .3),
 						hsla(14, 80%, 50%, 0));
 	}
-	& :is(.button__ghost, .services__icon i){
+	& .button__ghost{
 		color: var(--white-color);
 	}
 	& .projects__card:hover{
@@ -66,4 +68,4 @@ body.dark-theme{
 			}
 		}
 	}
-}
+}

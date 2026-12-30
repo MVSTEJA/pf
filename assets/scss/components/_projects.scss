@@ -10,6 +10,12 @@
       padding: 1rem 1rem 2rem;
       transition: background-color .4s;
    }
+   &__img{
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      object-position: top;
+   }
    &__image{
       position: relative;
       margin-bottom: .75rem;
@@ -23,28 +29,17 @@
    &__content{
       margin-bottom: 1.25rem;
    }
-   &__subtitle{
-      position: relative;
-      display: inline-block;
-      font-size: var(--small-font-size);
-      font-weight: var(--font-medium);
-      color: var(--text-color);
-      margin-bottom: .75rem;
-      padding-left: 1.75rem;
-
-      &::after{
-         content: '';
-         width: 20px;
-         height: 1px;
-         background-color: var(--text-color);
-         position: absolute;
-         top: 50%;
-         left: 0;
-      }
-   }
    &__title{
       font-size: var(--h3-font-size);
       margin-bottom: .75rem;
+   }
+   &__description{
+      margin-bottom: .75rem;
+   }
+   &__tech{
+      font-size: var(--small-font-size);
+      font-weight: var(--font-medium);
+      color: var(--title-color);
    }
    &__buttons{
       display: flex;
@@ -73,4 +68,4 @@
    &__card:hover{
       background-color: var(--white-color);
    }
-}
+}

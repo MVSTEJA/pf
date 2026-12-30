@@ -1,0 +1,51 @@
+/*=============== EXPERIENCE ===============*/
+.experience{
+   &__container{
+      list-style: none;
+      display: grid;
+      row-gap: 2.5rem;
+   }
+   &__item{
+      display: grid;
+      row-gap: .5rem;
+   }
+   &__date{
+      position: relative;
+      width: max-content;
+      align-self: start;
+      font-size: var(--small-font-size);
+      font-weight: var(--font-medium);
+      padding-left: 1.75rem;
+
+      &::after{
+         content: '';
+         width: 20px;
+         height: 1px;
+         background-color: var(--text-color);
+         position: absolute;
+         top: 50%;
+         left: 0;
+      }
+   }
+   &__title{
+      font-size: var(--h3-font-size);
+   }
+   &__location{
+      font-size: var(--small-font-size);
+      margin-bottom: .75rem;
+   }
+   &__list{
+      list-style: square;
+      color: var(--title-color);
+      padding-left: 1.25rem;
+      margin-bottom: .75rem;
+
+      & li{
+         margin-bottom: .35rem;
+      }
+   }
+   &__tech{
+      font-size: var(--small-font-size);
+      font-weight: var(--font-medium);
+   }
+}
