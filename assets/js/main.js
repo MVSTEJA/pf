@@ -147,14 +147,32 @@ themeButton.addEventListener('click', () => {
 // Skipped for visitors who prefer reduced motion
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
    const sr = ScrollReveal({
-      distance: '24px',
-      duration: 500,
+      distance: '60px',
+      duration: 1000,
+      delay: 100,
       // reset: true // Animations repeat
    })
 
-   sr.reveal(`.home__perfil, .about__image, .contact__mail`, {origin: 'right'})
+   // Photos wait for their image to load, so the slide is always visible
+   document.querySelectorAll('.home__perfil, .about__image').forEach(photo =>{
+      const img = photo.querySelector('.home__img, .about__img')
+      const slideIn = () =>{
+         photo.style.visibility = ''
+         sr.reveal(photo, {origin: 'right'})
+      }
+
+      if(img.complete){
+         slideIn()
+      }else{
+         photo.style.visibility = 'hidden'
+         img.addEventListener('load', slideIn, {once: true})
+         img.addEventListener('error', slideIn, {once: true})
+      }
+   })
+
+   sr.reveal(`.contact__mail`, {origin: 'right'})
    sr.reveal(`.home__name, .home__info, 
               .about__container .section__title-1, .about__info, 
               .contact__social, .contact__data`, {origin: 'left'})
-   sr.reveal(`.work__item, .projects__card`, {origin: 'top', interval: 80})
+   sr.reveal(`.work__item, .projects__card`, {origin: 'top', interval: 100})
 }
